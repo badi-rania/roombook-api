@@ -1,9 +1,0 @@
-name: Bonjour
-on:
-  push:
-  workflow_dispatch:
-jobs:
-  bonjour:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "Bonjour ${{ github.actor }} !"
